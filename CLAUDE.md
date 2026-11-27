@@ -55,6 +55,16 @@ Protocolo (pedido de Lorena, 06/10/2026; flexibilizado por ella el mismo día: "
 
 - **Versiones del logo (enviadas por Lorena, 06/10/2026, guardadas en `posteos/plantilla/assets/`):** `logo-blanco-960.png` (todo blanco; para fondos lavanda y menta) y `logo-linea-960.png` (mariposa con línea negra sobre círculo blanco, texto blanco; también sobre arena, donde el blanco solo se pierde). `logo-color-960.png` sobre crema o blanco.
 
+## Respaldo del material · OBLIGATORIO (pedido de Lorena, 27/11/2026)
+
+Lorena: «Fíjate cómo evitar que vuelva a pasar, porque no puedo trabajar si se pierde el material». Pasó con «Vergüenza y culpa» (13 placas, Cyrulnik, OK del 26/10/2026): se armó en una sesión de Claude, se aprobó y nunca se guardó fuera de esa sesión. La sesión se cerró, su espacio de trabajo se borró y el carrusel se perdió. Cada sesión de Claude trabaja en un espacio temporal: **lo que no se sube a este repo, a Metricool o al calendario se pierde.**
+
+1. **Cada versión que se le muestra a Lorena se sube a este repo en el momento**, no recién cuando está aprobada: también los carruseles de más de 10 placas, los que se suben a mano y los que todavía no tienen fecha. Si cambia, se sobrescribe la misma carpeta (el historial de git guarda las anteriores).
+2. **El pie** (texto final, con fuentes y hashtags) va en la descripción del aviso del calendario de esa publicación, junto con la ruta de la carpeta del repo. Así cualquier sesión lo encuentra.
+3. **Una pieza no está «lista» hasta que se verificó el respaldo:** `git push` sin errores y la primera y la última placa responden 200 en `raw.githubusercontent.com`. Recién entonces se le dice a Lorena que está lista.
+4. **Revisión semanal (jueves):** comprobar que cada publicación de las dos semanas siguientes tiene sus placas en el repo o en Metricool y su pie en el calendario. Si falta algo, avisarle ese día, no el día de la publicación.
+5. Al empezar una sesión nueva, buscar el material primero acá, en Metricool y en el calendario; nunca suponer que está en la sesión.
+
 ## Organización
 
 - Una carpeta por publicación, con el mismo nombre que en el proyecto de placas (por ejemplo `yalom-grupo/`).
