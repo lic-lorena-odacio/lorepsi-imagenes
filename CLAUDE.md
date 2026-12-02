@@ -64,6 +64,8 @@ Lorena: «Fíjate cómo evitar que vuelva a pasar, porque no puedo trabajar si s
 3. **Una pieza no está «lista» hasta que se verificó el respaldo:** `git push` sin errores y la primera y la última placa responden 200 en `raw.githubusercontent.com`. Recién entonces se le dice a Lorena que está lista.
 4. **Revisión semanal (jueves):** comprobar que cada publicación de las dos semanas siguientes tiene sus placas en el repo o en Metricool y su pie en el calendario. Si falta algo, avisarle ese día, no el día de la publicación.
 5. Al empezar una sesión nueva, buscar el material primero acá, en Metricool y en el calendario; nunca suponer que está en la sesión.
+6. **Calendario de publicaciones (pedido de Lorena, 02/12/2026):** qué sale cada día y en qué estado está cada publicación vive en un solo lugar, el Claude Doc «Calendario de publicaciones · @lorepsi.uy» (doc id `aaef42b0-4174-4269-a011-8d045ef5fedd`), enlazado desde el Banco de temas. Se actualiza en el mismo momento en que una publicación se arma, se corrige, se autoriza, se programa o se descarta. Cuando Lorena pregunta qué se publica, se le muestra ese calendario, después de comprobarlo contra Metricool.
+7. Si el repo no se puede escribir (pasó el 01/12/2026 con «¿Trabajaste conmigo?»), la pieza se guarda igual en la página de revisión del mes y se avisa; nunca queda solo dentro de la conversación.
 
 ## Organización
 
