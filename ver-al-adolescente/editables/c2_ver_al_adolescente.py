@@ -73,7 +73,8 @@ S[9]=(C['crema'],f'''<div class="num">9/{N}</div>
 <h1 class="abs" style="left:140px;top:520px;width:800px;text-align:center;font-size:104px">Mirar para<br><em>comprender.</em></h1>
 <div class="abs" style="left:490px;top:820px;width:100px;height:2px;background:{C['oro']}"></div>
 <img class="abs" src="file://{A}/firma_nombre.png" style="left:300px;top:870px;width:480px">
-<p class="abs" style="left:140px;top:950px;width:800px;text-align:center;font-size:28px;letter-spacing:1px;font-weight:500">Psicóloga, Psicoterapeuta y Psicotraumatóloga</p>
+<div class="abs" style="left:510px;top:940px;width:60px;height:1.5px;background:{C['oro']}"></div>
+<p class="abs" style="left:140px;top:964px;width:800px;text-align:center;font-family:Raleway;font-size:25px;font-weight:300;letter-spacing:6px;line-height:1.6;color:#6b6b6b">PSICÓLOGA · PSICOTERAPEUTA<br>PSICOTRAUMATÓLOGA</p>
 ''')
 only=[int(x) for x in sys.argv[1:]] or list(S)
 for i in only:

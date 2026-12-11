@@ -85,11 +85,10 @@ S[7]=(C['crema'],f'''{hdr(7)}
 {acu('lavanda2',700,900,480,0,.6)}
 <div class="abs paso" style="left:140px;top:280px">4</div>
 <h2 class="abs" style="left:290px;top:290px;width:660px">El límite llega después de la <em>calma</em></h2>
-<p class="abs body" style="left:140px;top:510px;width:800px;font-size:41px">Los límites firmes y amables no deberían depender de nuestro cansancio.</p>
-<div class="abs" style="left:140px;top:740px;width:340px;height:170px;border-radius:85px;background:{C['menta']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Conectar</div>
-<div class="abs" style="left:505px;top:800px;font-size:50px;color:{C['oro']}">→</div>
-<div class="abs" style="left:600px;top:740px;width:340px;height:170px;border-radius:85px;background:{C['arena']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Redirigir</div>
-<p class="abs body" style="left:140px;top:960px;width:800px;font-size:37px">Con el cuerpo en calma se puede hablar de lo que pasó y de lo que no se negocia.</p>
+<div class="abs" style="left:140px;top:540px;width:340px;height:170px;border-radius:85px;background:{C['menta']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Conectar</div>
+<div class="abs" style="left:505px;top:600px;font-size:50px;color:{C['oro']}">→</div>
+<div class="abs" style="left:600px;top:540px;width:340px;height:170px;border-radius:85px;background:{C['arena']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Redirigir</div>
+<p class="abs body" style="left:140px;top:790px;width:800px;font-size:41px">Con el cuerpo en calma se puede hablar de lo que pasó y de lo que no se negocia.</p>
 ''')
 # 8 paso 5
 S[8]=(C['menta'],f'''{hdr(8)}
@@ -107,8 +106,9 @@ S[9]=(C['crema'],f'''<div class="num">9/{N}</div>
 <h1 class="abs" style="left:140px;top:520px;width:800px;text-align:center;font-size:104px">Calma<br><em>compartida.</em></h1>
 <div class="abs" style="left:490px;top:820px;width:100px;height:2px;background:{C['oro']}"></div>
 <img class="abs" src="file://{A}/firma_nombre.png" style="left:300px;top:870px;width:480px">
-<p class="abs" style="left:140px;top:950px;width:800px;text-align:center;font-size:28px;letter-spacing:1px;font-weight:500">Psicóloga, Psicoterapeuta y Psicotraumatóloga</p>
-<p class="abs" style="left:140px;top:1080px;width:800px;text-align:center;font-size:30px;color:{C['violeta']};font-weight:600">Guárdalo para cuando lo necesites</p>
+<div class="abs" style="left:510px;top:940px;width:60px;height:1.5px;background:{C['oro']}"></div>
+<p class="abs" style="left:140px;top:964px;width:800px;text-align:center;font-family:Raleway;font-size:25px;font-weight:300;letter-spacing:6px;line-height:1.6;color:#6b6b6b">PSICÓLOGA · PSICOTERAPEUTA<br>PSICOTRAUMATÓLOGA</p>
+<p class="abs" style="left:140px;top:1090px;width:800px;text-align:center;font-size:30px;color:{C['violeta']};font-weight:600">Guárdalo para cuando lo necesites</p>
 ''')
 only=[int(x) for x in sys.argv[1:]] or list(S)
 for i in only:
