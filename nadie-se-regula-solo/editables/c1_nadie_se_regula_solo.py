@@ -85,10 +85,11 @@ S[7]=(C['crema'],f'''{hdr(7)}
 {acu('lavanda2',700,900,480,0,.6)}
 <div class="abs paso" style="left:140px;top:280px">4</div>
 <h2 class="abs" style="left:290px;top:290px;width:660px">El límite llega después de la <em>calma</em></h2>
-<div class="abs" style="left:140px;top:540px;width:340px;height:170px;border-radius:85px;background:{C['menta']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Conectar</div>
-<div class="abs" style="left:505px;top:600px;font-size:50px;color:{C['oro']}">→</div>
-<div class="abs" style="left:600px;top:540px;width:340px;height:170px;border-radius:85px;background:{C['arena']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Redirigir</div>
-<p class="abs body" style="left:140px;top:790px;width:800px;font-size:41px">Con el cuerpo en calma se puede hablar de lo que pasó y de lo que no se negocia.</p>
+<p class="abs body" style="left:140px;top:500px;width:800px;font-size:41px">Si no estás listo es mejor tomarte una pausa que hacerlo desde la desregulación</p>
+<div class="abs" style="left:140px;top:740px;width:340px;height:170px;border-radius:85px;background:{C['menta']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Conectar</div>
+<div class="abs" style="left:505px;top:800px;font-size:50px;color:{C['oro']}">→</div>
+<div class="abs" style="left:600px;top:740px;width:340px;height:170px;border-radius:85px;background:{C['arena']};text-align:center;line-height:170px;font-family:Lora;font-size:46px">Redirigir</div>
+<p class="abs body" style="left:140px;top:960px;width:800px;font-size:39px">Con el cuerpo en calma se puede hablar de lo que pasó y de lo que no se negocia.</p>
 ''')
 # 8 paso 5
 S[8]=(C['menta'],f'''{hdr(8)}
