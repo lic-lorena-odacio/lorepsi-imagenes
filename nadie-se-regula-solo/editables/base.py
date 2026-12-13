@@ -36,3 +36,7 @@ def render(html,out_jpg,w=1080,h=1350):
     if img.size!=(w,h): img=img.resize((w,h))
     img.save(out_jpg,quality=93); pdf.close(); os.remove(pdf_path)
     return out_jpg
+FOT='/home/claude/render/assets/fotos'
+def foto(name,left,top,w,h,radius='0',pos='50% 50%',extra=''):
+    return (f'<div class="abs" style="left:{left}px;top:{top}px;width:{w}px;height:{h}px;border-radius:{radius};'
+            f'background-image:url(file://{FOT}/g_{name}.jpg);background-size:cover;background-position:{pos};{extra}"></div>')

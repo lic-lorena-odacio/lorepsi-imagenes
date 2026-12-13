@@ -50,14 +50,15 @@ S[3]=(C['crema'],f'''{hdr(3)}
 ''')
 # 4 paso 1
 S[4]=(C['arena'],f'''{hdr(4)}
-{acu('menta1',650,880,520,10,.8)}
+{acu('menta1',560,700,560,10,.55)}
 <div class="abs paso" style="left:140px;top:280px">1</div>
 <h2 class="abs" style="left:290px;top:290px;width:650px">Primero, tu propia <em>tormenta</em></h2>
-<p class="abs lora" style="left:140px;top:520px;width:800px;font-size:44px;line-height:1.35;font-style:italic;color:{C['violeta']}">«Para poder ofrecer calma, primero necesitamos aprender a atravesar nuestras propias tormentas emocionales.»</p>
-<div class="abs" style="left:140px;top:800px;width:800px">
-<p class="body" style="font-size:40px;margin-bottom:20px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Respira más lento que de costumbre.</p>
-<p class="body" style="font-size:40px;margin-bottom:20px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Afloja los hombros y la mandíbula.</p>
-<p class="body" style="font-size:40px;margin-bottom:20px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Si te desbordaste, date un minuto antes de intervenir.</p></div>
+<p class="abs lora" style="left:140px;top:500px;width:800px;font-size:44px;line-height:1.35;font-style:italic;color:{C['violeta']}">«Para poder ofrecer calma, primero necesitamos aprender a atravesar nuestras propias tormentas emocionales.»</p>
+{foto('mar-en-calma',650,790,300,300,'50%','50% 45%','border:3px solid '+C['oro']+';')}
+<div class="abs" style="left:140px;top:790px;width:470px">
+<p class="body" style="font-size:38px;margin-bottom:22px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Respira más lento que de costumbre.</p>
+<p class="body" style="font-size:38px;margin-bottom:22px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Afloja los hombros y la mandíbula.</p>
+<p class="body" style="font-size:38px;margin-bottom:22px;padding-left:44px;position:relative"><span class="oro" style="position:absolute;left:0;top:0">●</span>Si te desbordaste, date un minuto antes de intervenir.</p></div>
 ''')
 # 5 paso 2
 items=[('Voz más baja y más lenta','tu tono le llega antes que tu argumento'),('A su altura, de costado','no de frente ni desde arriba'),('Menos palabras','más presencia')]
@@ -72,13 +73,15 @@ S[5]=(C['crema'],f'''{hdr(5)}
 ''')
 # 6 paso 3 tabla
 pares=[('«Veo que esto te enojó mucho.»','«No es para tanto.»'),('«Estoy acá.»','«Cálmate ya.»'),('«Cuando quieras, lo hablamos.»','«¿Por qué siempre haces lo mismo?»')]
-tr=''.join(f'<tr><td style="padding:22px 18px;border-top:2px solid rgba(255,255,255,.9);font-size:37px;line-height:1.3;width:50%">{a}</td><td style="padding:22px 18px;border-top:2px solid rgba(255,255,255,.9);font-size:37px;line-height:1.3;color:#6b6b6b">{b}</td></tr>' for a,b in pares)
+tr=''.join(f'<tr><td style="padding:18px 18px;border-top:2px solid rgba(255,255,255,.9);font-size:36px;line-height:1.3;width:50%">{a}</td><td style="padding:18px 18px;border-top:2px solid rgba(255,255,255,.9);font-size:36px;line-height:1.3;color:#6b6b6b">{b}</td></tr>' for a,b in pares)
 S[6]=(C['verde'],f'''{hdr(6)}
-<div class="abs paso" style="left:140px;top:280px">3</div>
-<h2 class="abs" style="left:290px;top:290px;width:660px">Validar no es estar de <em>acuerdo</em></h2>
-<p class="abs body" style="left:140px;top:500px;width:800px;font-size:39px">Es decirle que lo que siente tiene sentido, aunque lo que hizo no esté bien.</p>
-<table class="abs" style="left:140px;top:680px;width:800px;border-collapse:collapse;background:rgba(242,239,237,.6);border-radius:20px">
-<tr><td style="padding:22px 18px;font-size:26px;letter-spacing:4px;font-weight:700;color:{C['violeta']}">ACERCA</td><td style="padding:22px 18px;font-size:26px;letter-spacing:4px;font-weight:700;color:#6b6b6b">ALEJA</td></tr>{tr}</table>
+<div class="abs paso" style="left:140px;top:270px">3</div>
+<h2 class="abs" style="left:290px;top:280px;width:660px">Validar no es estar de <em>acuerdo</em></h2>
+<p class="abs body" style="left:140px;top:470px;width:800px;font-size:39px">Es decirle que lo que siente tiene sentido, aunque lo que hizo no esté bien.</p>
+<table class="abs" style="left:140px;top:630px;width:800px;border-collapse:collapse;background:rgba(242,239,237,.6);border-radius:20px">
+<tr><td style="padding:18px 18px;font-size:26px;letter-spacing:4px;font-weight:700;color:{C['violeta']}">ACERCA</td><td style="padding:18px 18px;font-size:26px;letter-spacing:4px;font-weight:700;color:#6b6b6b">ALEJA</td></tr>{tr}</table>
+{foto('abrazo',0,1100,1080,250,'0','50% 42%')}
+<div class="abs" style="left:0;top:1097px;width:1080px;height:3px;background:{C['oro']}"></div>
 ''')
 # 7 paso 4
 S[7]=(C['crema'],f'''{hdr(7)}
@@ -95,10 +98,11 @@ S[7]=(C['crema'],f'''{hdr(7)}
 S[8]=(C['menta'],f'''{hdr(8)}
 <div class="abs paso" style="left:140px;top:280px">5</div>
 <h2 class="abs" style="left:290px;top:290px;width:660px">Si te desbordaste, <em>repara</em></h2>
-<p class="abs body" style="left:140px;top:500px;width:800px;font-size:41px">Nadie acompaña sin equivocarse. Lo que fortalece el vínculo no es no fallar nunca: es volver, ponerle palabras y reparar.</p>
-<div class="abs" style="left:180px;top:800px;width:720px;background:{C['crema']};border-radius:34px 34px 34px 6px;padding:40px 46px">
-<p class="lora" style="font-size:38px;line-height:1.38;font-style:italic">«Ayer te grité. No estuvo bien, y no fue tu culpa. Estoy aprendiendo a hacerlo distinto.»</p></div>
-<div class="abs" style="left:180px;top:800px;width:6px;height:0"></div>
+<p class="abs body" style="left:140px;top:480px;width:800px;font-size:40px">Nadie acompaña sin equivocarse. Lo que fortalece el vínculo no es no fallar nunca: es volver, ponerle palabras y reparar.</p>
+<div class="abs" style="left:140px;top:790px;width:480px;background:{C['crema']};border-radius:34px 34px 34px 6px;padding:36px 40px">
+<p class="lora" style="font-size:36px;line-height:1.36;font-style:italic">«Ayer te grité. No estuvo bien, y no fue tu culpa. Estoy aprendiendo a hacerlo distinto.»</p></div>
+<div class="abs" style="left:655px;top:770px;width:300px;height:370px;background:#fff;padding:16px 16px 58px 16px;transform:rotate(4deg);box-shadow:0 10px 26px rgba(44,44,44,.18)">
+<div style="width:268px;height:296px;background-image:url(file://{FOT}/g_abrazo-dos-mujeres.jpg);background-size:cover;background-position:38% 40%"></div></div>
 ''')
 # 9 cierre
 S[9]=(C['crema'],f'''<div class="num">9/{N}</div>

@@ -7,15 +7,11 @@ S={}
 S[1]=(C['arena'],f'''
 {acu('lavanda1',620,60,520,-10,.75)}{acu('menta2',-180,900,560,30,.8)}
 <div class="abs kicker" style="left:140px;top:220px">ADULTOCENTRISMO</div>
-<svg class="abs" style="left:520px;top:300px" width="420" height="300" viewBox="0 0 420 300">
- <line x1="0" y1="250" x2="420" y2="250" stroke="{C['oro']}" stroke-width="3"/>
- <circle cx="120" cy="150" r="100" fill="{C['crema']}"/><circle cx="120" cy="150" r="100" fill="none" stroke="{C['carbon']}" stroke-width="2"/>
- <circle cx="310" cy="190" r="60" fill="{C['verde']}"/><circle cx="310" cy="190" r="60" fill="none" stroke="{C['violeta']}" stroke-width="2"/>
- <line x1="80" y1="140" x2="350" y2="140" stroke="{C['violeta']}" stroke-width="2" stroke-dasharray="6 8"/>
-</svg>
-<h1 class="abs" style="left:140px;top:590px;width:800px;font-size:112px">Ver al adolescente <em>como es</em></h1>
-<p class="abs" style="left:142px;top:1010px;font-size:30px;letter-spacing:2px;font-weight:500">Klaudio Duarte Quapper</p>
-<div class="abs" style="left:142px;top:1062px;width:90px;height:2px;background:{C['oro']}"></div>
+{foto('joven-ventana',560,200,380,370,'190px 190px 0 0','66% 50%')}
+<div class="abs" style="left:540px;top:570px;width:420px;height:3px;background:{C['oro']}"></div>
+<h1 class="abs" style="left:140px;top:620px;width:800px;font-size:112px">Ver al adolescente <em>como es</em></h1>
+<p class="abs" style="left:142px;top:1030px;font-size:30px;letter-spacing:2px;font-weight:500">Klaudio Duarte Quapper</p>
+<div class="abs" style="left:142px;top:1082px;width:90px;height:2px;background:{C['oro']}"></div>
 <div class="abs" style="left:760px;top:1140px;font-size:28px;letter-spacing:5px;font-weight:700;color:{C['violeta']}">DESLIZA →</div>
 ''')
 S[2]=(C['crema'],f'''{hdr(2)}
@@ -39,11 +35,12 @@ S[4]=(C['crema'],f'''{hdr(4)}
 {bub}
 ''')
 S[5]=(C['menta'],f'''{hdr(5)}
-{acu('arena1',720,900,460,0,.8)}
+{acu('arena1',700,-160,460,0,.7)}
 <h2 class="abs" style="left:140px;top:280px;width:800px">¿Qué aprende un adolescente cuando su voz <em>no cuenta</em>?</h2>
 <div class="abs" style="left:140px;top:580px;width:380px;height:220px;border-radius:30px;background:{C['crema']};text-align:center;padding-top:50px"><p style="font-family:Lora;font-size:58px">Callar</p><p style="font-size:30px;margin-top:6px">se retira, se cierra</p></div>
 <div class="abs" style="left:560px;top:580px;width:380px;height:220px;border-radius:30px;background:{C['crema']};text-align:center;padding-top:50px"><p style="font-family:Lora;font-size:58px">Gritar</p><p style="font-size:30px;margin-top:6px">se opone, se enfrenta</p></div>
-<p class="abs body" style="left:140px;top:870px;width:800px;font-size:41px">En los dos casos se pierde lo mismo: <b>la confianza para contar lo que le pasa</b>.</p>
+{foto('chica-auto',140,860,300,300,'30px','42% 40%')}
+<p class="abs body" style="left:480px;top:870px;width:460px;font-size:40px">En los dos casos se pierde lo mismo: <b>la confianza para contar lo que le pasa</b>.</p>
 ''')
 S[6]=(C['crema'],f'''{hdr(6)}
 {acu('lavanda0',-160,880,520,0,.6)}
@@ -62,10 +59,10 @@ S[7]=(C['arena'],f'''{hdr(7)}
 S[8]=(C['verde'],f'''{hdr(8)}
 <div class="abs" style="left:0;top:250px;width:100px;height:940px;background:{C['lavanda']}"></div>
 <div class="abs" style="left:100px;top:250px;width:3px;height:940px;background:{C['oro']}"></div>
-{acu('arena2',720,880,460,0,.8)}
 <h2 class="abs" style="left:170px;top:290px;width:770px">Escuchar no es renunciar a la <em>autoridad</em></h2>
 <p class="abs body" style="left:170px;top:520px;width:760px;font-size:40px">Ver al adolescente como es no significa dejar de poner límites.</p>
-<p class="abs lora" style="left:170px;top:740px;width:760px;font-size:60px;line-height:1.2">Significa poner límites <em>con</em> alguien, no <em>sobre</em> alguien.</p>
+<p class="abs lora" style="left:170px;top:690px;width:760px;font-size:60px;line-height:1.2">Significa poner límites <em>con</em> alguien, no <em>sobre</em> alguien.</p>
+{foto('conversando-escalones',103,850,977,345,'0','50% 44%')}
 ''')
 S[9]=(C['crema'],f'''<div class="num">9/{N}</div>
 {acu('lavanda2',650,-100,520,0,.7)}{acu('arena0',-180,900,520,0,.8)}
