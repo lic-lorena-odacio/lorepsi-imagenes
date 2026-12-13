@@ -4,15 +4,13 @@ OUT='/home/claude/render/out/ver-al-adolescente'
 N=9
 def hdr(i): return f'<div class="marca">C R I S Á L I D A</div><div class="num">{i}/{N}</div>'
 S={}
-S[1]=(C['arena'],f'''
-{acu('lavanda1',620,60,520,-10,.75)}{acu('menta2',-180,900,560,30,.8)}
-<div class="abs kicker" style="left:140px;top:220px">ADULTOCENTRISMO</div>
-{foto('joven-ventana',560,200,380,370,'190px 190px 0 0','66% 50%')}
-<div class="abs" style="left:540px;top:570px;width:420px;height:3px;background:{C['oro']}"></div>
-<h1 class="abs" style="left:140px;top:620px;width:800px;font-size:112px">Ver al adolescente <em>como es</em></h1>
-<p class="abs" style="left:142px;top:1030px;font-size:30px;letter-spacing:2px;font-weight:500">Klaudio Duarte Quapper</p>
-<div class="abs" style="left:142px;top:1082px;width:90px;height:2px;background:{C['oro']}"></div>
-<div class="abs" style="left:760px;top:1140px;font-size:28px;letter-spacing:5px;font-weight:700;color:{C['violeta']}">DESLIZA →</div>
+S[1]=(C['arena'],f'''{foto('joven-ventana',0,0,1080,1350,'0','22% 50%')}
+<div class="abs" style="left:140px;top:545px;width:560px;background:rgba(242,239,237,.93);border-radius:6px;padding:46px 48px 40px 48px;border-top:4px solid {C['oro']}">
+<p class="kicker" style="font-size:22px">ADULTOCENTRISMO</p>
+<h1 style="font-size:84px;margin-top:20px;line-height:1.05">Ver al adolescente <em>como es</em></h1>
+<p style="font-size:28px;letter-spacing:2px;font-weight:500;margin-top:30px">Klaudio Duarte Quapper</p>
+<p style="font-size:26px;letter-spacing:5px;font-weight:700;color:{C['violeta']};margin-top:30px;text-align:right">DESLIZA →</p>
+</div>
 ''')
 S[2]=(C['crema'],f'''{hdr(2)}
 {acu('verde1',700,-140,480,0,.7)}
@@ -34,13 +32,13 @@ S[4]=(C['crema'],f'''{hdr(4)}
 <p class="abs kicker" style="left:140px;top:250px">FRASES QUE LO MUESTRAN</p>
 {bub}
 ''')
-S[5]=(C['menta'],f'''{hdr(5)}
-{acu('arena1',700,-160,460,0,.7)}
-<h2 class="abs" style="left:140px;top:280px;width:800px">¿Qué aprende un adolescente cuando su voz <em>no cuenta</em>?</h2>
-<div class="abs" style="left:140px;top:580px;width:380px;height:220px;border-radius:30px;background:{C['crema']};text-align:center;padding-top:50px"><p style="font-family:Lora;font-size:58px">Callar</p><p style="font-size:30px;margin-top:6px">se retira, se cierra</p></div>
-<div class="abs" style="left:560px;top:580px;width:380px;height:220px;border-radius:30px;background:{C['crema']};text-align:center;padding-top:50px"><p style="font-family:Lora;font-size:58px">Gritar</p><p style="font-size:30px;margin-top:6px">se opone, se enfrenta</p></div>
-{foto('chica-auto',140,860,300,300,'30px','42% 40%')}
-<p class="abs body" style="left:480px;top:870px;width:460px;font-size:40px">En los dos casos se pierde lo mismo: <b>la confianza para contar lo que le pasa</b>.</p>
+S[5]=(C['menta'],f'''{foto('chica-auto',0,0,470,1350,'0','36% 50%')}
+<div class="abs" style="left:470px;top:0;width:3px;height:1350px;background:{C['oro']}"></div>
+<div class="marca" style="left:520px">C R I S Á L I D A</div><div class="num">5/{N}</div>
+<h2 class="abs" style="left:520px;top:270px;width:420px;font-size:54px">¿Qué aprende un adolescente cuando su voz <em>no cuenta</em>?</h2>
+<div class="abs" style="left:520px;top:640px;width:420px;height:130px;border-radius:26px;background:{C['crema']};padding:20px 30px"><p style="font-family:Lora;font-size:48px;line-height:1.1">Callar</p><p style="font-size:27px;margin-top:4px">se retira, se cierra</p></div>
+<div class="abs" style="left:520px;top:790px;width:420px;height:130px;border-radius:26px;background:{C['crema']};padding:20px 30px"><p style="font-family:Lora;font-size:48px;line-height:1.1">Gritar</p><p style="font-size:27px;margin-top:4px">se opone, se enfrenta</p></div>
+<p class="abs body" style="left:520px;top:950px;width:420px;font-size:34px;line-height:1.38">En los dos casos se pierde lo mismo: <b>la confianza para contar lo que le pasa</b>.</p>
 ''')
 S[6]=(C['crema'],f'''{hdr(6)}
 {acu('lavanda0',-160,880,520,0,.6)}
@@ -57,12 +55,13 @@ S[7]=(C['arena'],f'''{hdr(7)}
 <tr><td style="padding:20px 18px;font-size:25px;letter-spacing:4px;font-weight:700;color:#6b6b6b">EN LUGAR DE</td><td style="padding:20px 18px;font-size:25px;letter-spacing:4px;font-weight:700;color:{C['violeta']}">PRUEBA</td></tr>{tr}</table>
 ''')
 S[8]=(C['verde'],f'''{hdr(8)}
-<div class="abs" style="left:0;top:250px;width:100px;height:940px;background:{C['lavanda']}"></div>
-<div class="abs" style="left:100px;top:250px;width:3px;height:940px;background:{C['oro']}"></div>
-<h2 class="abs" style="left:170px;top:290px;width:770px">Escuchar no es renunciar a la <em>autoridad</em></h2>
-<p class="abs body" style="left:170px;top:520px;width:760px;font-size:40px">Ver al adolescente como es no significa dejar de poner límites.</p>
-<p class="abs lora" style="left:170px;top:690px;width:760px;font-size:60px;line-height:1.2">Significa poner límites <em>con</em> alguien, no <em>sobre</em> alguien.</p>
-{foto('conversando-escalones',103,850,977,345,'0','50% 44%')}
+<div class="abs" style="left:0;top:250px;width:100px;height:480px;background:{C['lavanda']}"></div>
+<div class="abs" style="left:100px;top:250px;width:3px;height:480px;background:{C['oro']}"></div>
+<h2 class="abs" style="left:170px;top:280px;width:770px;font-size:62px">Escuchar no es renunciar a la <em>autoridad</em></h2>
+<p class="abs body" style="left:170px;top:450px;width:760px;font-size:36px">Ver al adolescente como es no significa dejar de poner límites.</p>
+<p class="abs lora" style="left:170px;top:575px;width:760px;font-size:52px;line-height:1.2">Significa poner límites <em>con</em> alguien, no <em>sobre</em> alguien.</p>
+{foto('conversando-escalones',0,760,1080,590,'0','50% 60%')}
+<div class="abs" style="left:0;top:757px;width:1080px;height:3px;background:{C['oro']}"></div>
 ''')
 S[9]=(C['crema'],f'''<div class="num">9/{N}</div>
 {acu('lavanda2',650,-100,520,0,.7)}{acu('arena0',-180,900,520,0,.8)}
