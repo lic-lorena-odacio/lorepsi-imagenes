@@ -51,8 +51,8 @@ S[5]=(C['crema'],f"""{foto('dos-sillas',0,0,1080,600,'0','50% 88%')}
 {hdr(5,'#F2EFED')}
 <div class="abs" style="left:0;top:600px;width:1080px;height:3px;background:{C['oro']}"></div>
 {acu('lavanda1',800,1040,360,0,.5)}
-<h2 class="abs" style="left:140px;top:640px;width:800px;font-size:60px">Dos cojines, <em>dos voces</em></h2>
-<p class="abs lora" style="left:140px;top:735px;width:800px;font-size:35px;line-height:1.36;font-style:italic;color:{C['violeta']}">«Pon dos cojines uno frente a otro. Siéntate en uno y mira al otro.»</p>
+<h2 class="abs" style="left:140px;top:640px;width:800px;font-size:60px">Dos almohadones, <em>dos voces</em></h2>
+<p class="abs lora" style="left:140px;top:735px;width:800px;font-size:35px;line-height:1.36;font-style:italic;color:{C['violeta']}">Pones dos almohadones uno frente al otro. Te sientas en uno y miras al otro.</p>
 <p class="abs body" style="left:140px;top:870px;width:800px;font-size:33px">Primero le hablas al niño. Después cambias de lugar y lo dejas hablar a él.</p>
 <p class="abs body" style="left:140px;top:1000px;width:800px;font-size:33px">Es pariente de la <em>silla vacía</em> de la Gestalt: dar lugar a una voz que no lo tuvo.</p>
 """)
