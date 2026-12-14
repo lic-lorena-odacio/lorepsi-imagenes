@@ -37,6 +37,14 @@ Protocolo (pedido de Lorena, 06/10/2026; flexibilizado por ella el mismo día: "
 6. **Cancelar.** Si Lorena pide frenarla, vuelve a borrador.
 7. **Aviso.** Claude confirma qué quedó programado y cuándo; después de la hora, verifica que salió y avisa.
 
+## Marcos teóricos en cada posteo · OBLIGATORIO (pedido de Lorena, 14/12/2026)
+
+Lorena: «Busca siempre agregar lecturas del feminismo a los posteos, términos», «Así como a la psicotraumatología o vocabulario de terapia gestalt», «CFT», «Abordaje transdiagnóstico», «Abordaje sensible al trauma».
+
+- En cada carrusel, reel y pie, Claude busca sumar, donde el tema lo permita, lecturas y términos de estos marcos: **feminismos** (por ejemplo, «lo personal es político», trabajo de cuidados, carga mental), **Psicotraumatología**, **Psicoterapia Gestáltica** (darse cuenta, aquí y ahora, asuntos inconclusos, teoría paradójica del cambio, figura y fondo), **Terapia Centrada en la Compasión (CFT)**, **abordaje transdiagnóstico** y **abordaje sensible al trauma**.
+- Siempre con fuente (autora o autor y año) y con datos verificados; en las placas, el término, y el desarrollo y la referencia, en el pie o en el primer comentario. Sin forzarlo cuando el tema no da, y sin repetir lo que ya salió (lista «Ya publicado en Instagram»).
+- **Sus referentes:** Lorena va a pasar la lista de sus referentes. Preguntársela si todavía no está acá, y sumarla en esta sección cuando la mande.
+
 ## Criterios de las placas · OBLIGATORIO
 
 - **Máximo 10 placas por carrusel (pedido de Lorena, 11/10/2026).** Instagram permite 20, pero la conexión que usan Metricool y las demás apps de programación publica solo las primeras 10 y corta el resto sin avisar (pasó con el carrusel de EMDR de 17 placas). Con 10 o menos, sale automático desde Metricool. Las fuentes van en el pie, sin placa propia. Los carruseles ya hechos o en proceso con más de 10 se dejan así y los sube Lorena a mano; no se programan en Metricool como automáticos.
