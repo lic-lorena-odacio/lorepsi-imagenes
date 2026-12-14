@@ -54,7 +54,7 @@ S[5]=(C['crema'],f"""{foto('dos-sillas',0,0,1080,600,'0','50% 88%')}
 <h2 class="abs" style="left:140px;top:640px;width:800px;font-size:60px">Dos almohadones, <em>dos voces</em></h2>
 <p class="abs lora" style="left:140px;top:735px;width:800px;font-size:35px;line-height:1.36;font-style:italic;color:{C['violeta']}">Pones dos almohadones uno frente al otro. Te sientas en uno y miras al otro.</p>
 <p class="abs body" style="left:140px;top:870px;width:800px;font-size:33px">Primero le hablas al niño. Después cambias de lugar y lo dejas hablar a él.</p>
-<p class="abs body" style="left:140px;top:1000px;width:800px;font-size:33px">Es pariente de la <em>silla vacía</em> de la Gestalt: dar lugar a una voz que no lo tuvo.</p>
+<p class="abs body" style="left:140px;top:1000px;width:840px;font-size:33px">Esta práctica dialoga con la <em>silla vacía</em> de la Gestalt,<br>que nace del psicodrama de Moreno<br>y se nutre del zen.</p>
 """)
 # 6 dialogo
 S[6]=(C['verde'],f"""{hdr(6)}
