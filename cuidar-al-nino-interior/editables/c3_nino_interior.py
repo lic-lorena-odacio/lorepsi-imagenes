@@ -23,7 +23,7 @@ S[2]=(C['menta'],f"""{hdr(2)}
 <h2 class="abs" style="left:140px;top:290px;width:800px;font-size:70px">En la infancia éramos muy <em>vulnerables</em>.</h2>
 <div class="abs" style="left:140px;top:500px;width:4px;height:330px;background:{C['oro']}"></div>
 <p class="abs lora" style="left:180px;top:500px;width:740px;font-size:42px;line-height:1.38;font-style:italic">«Una mirada severa de nuestro padre podía hacernos sentir desdichados. Una palabra fuerte de nuestra madre podía causarnos una herida en el corazón.»</p>
-<p class="abs body" style="left:140px;top:900px;width:780px;font-size:38px">De niños sentíamos mucho, pero era difícil expresarlo. Y no siempre había alguien que pudiera <em>escucharnos</em>.</p>
+<p class="abs body" style="left:140px;top:900px;width:780px;font-size:38px">De niños sentíamos mucho, pero era difícil expresarlo, y no siempre había alguien que pudiera <em>escucharnos</em>.</p>
 <p class="abs" style="left:140px;top:1120px;font-size:23px;letter-spacing:3px;color:#6b6b6b">THICH NHAT HANH</p>
 """)
 # 3 semilla de maiz + asunto inconcluso
@@ -59,13 +59,13 @@ S[5]=(C['crema'],f"""{foto('dos-sillas',0,0,1080,600,'0','50% 88%')}
 # 6 dialogo
 S[6]=(C['verde'],f"""{hdr(6)}
 {acu('arena0',660,-120,480,10,.65)}
-<h2 class="abs" style="left:140px;top:270px;width:800px;font-size:62px">Dejar que <em>el niño hable</em></h2>
+<h2 class="abs" style="left:140px;top:270px;width:800px;font-size:62px">Dar voz a <em>nuestro niño</em></h2>
 <div class="abs" style="left:140px;top:440px;width:720px;background:{C['crema']};border-radius:40px 40px 40px 8px;padding:36px 46px;box-shadow:0 10px 26px rgba(44,44,44,.12)">
 <p style="font-size:21px;letter-spacing:4px;font-weight:700;color:#6b6b6b">EL NIÑO</p>
-<p class="lora" style="font-size:35px;line-height:1.34;font-style:italic;margin-top:10px">Tiene miedo, se siente frágil e indefenso. Desea mucho que esté presente una persona adulta.</p></div>
+<p class="lora" style="font-size:35px;line-height:1.34;font-style:italic;margin-top:10px">Tengo miedo, me siento frágil e indefenso. Deseo mucho que esté presente una persona adulta.</p></div>
 <div class="abs" style="left:220px;top:760px;width:720px;background:{C['menta']};border-radius:40px 40px 8px 40px;padding:36px 46px;box-shadow:0 10px 26px rgba(44,44,44,.12)">
 <p style="font-size:21px;letter-spacing:4px;font-weight:700;color:#6b6b6b">LA PERSONA ADULTA</p>
-<p class="lora" style="font-size:35px;line-height:1.34;font-style:italic;margin-top:10px">«Bien, te he escuchado, mi niño interior. Y comprendo totalmente tu sufrimiento.»</p></div>
+<p class="lora" style="font-size:35px;line-height:1.34;font-style:italic;margin-top:10px">«Bien, te he escuchado, mi niño interior, y comprendo totalmente tu sufrimiento.»</p></div>
 <p class="abs body" style="left:140px;top:1075px;width:800px;font-size:33px">No pedía que el dolor desapareciera. Pedía <em>compañía</em>.</p>
 """)
 # 7 padres de cinco anos + responsabilidad
@@ -73,8 +73,9 @@ S[7]=(C['arena'],f"""{hdr(7)}
 {acu('menta1',-180,-160,500,0,.6)}
 <h2 class="abs" style="left:140px;top:290px;width:800px;font-size:64px">«Tu padre tuvo cinco años antes de <em>convertirse en padre</em>.»</h2>
 <p class="abs body" style="left:140px;top:560px;width:790px;font-size:37px">Mirar la historia de quienes nos criaron ayuda a entender de dónde vino el daño.</p>
-<div class="abs" style="left:140px;top:790px;width:800px;background:{C['crema']};border-radius:26px;padding:40px 48px;border-left:4px solid {C['oro']}">
-<p class="body" style="font-size:36px">Comprender no obliga a perdonar. La compasión no borra la <em>responsabilidad</em> de quien dañó.</p></div>
+<div class="abs" style="left:140px;top:770px;width:800px;background:{C['crema']};border-radius:26px;padding:40px 48px;border-left:4px solid {C['oro']}">
+<p class="body" style="font-size:35px">Puedo elegir poner límites, verlo por períodos cortos o incluso dejar de relacionarme, y aun así <em>comprender</em>.</p>
+<p class="body" style="font-size:35px;margin-top:22px">Comprender no siempre es sinónimo de reconciliación. La compasión no borra la responsabilidad de quien dañó.</p></div>
 """)
 # 8 no en soledad (sangha)
 S[8]=(C['menta'],f"""{hdr(8)}
@@ -82,9 +83,9 @@ S[8]=(C['menta'],f"""{hdr(8)}
 <div class="abs" style="left:118px;top:0;width:3px;height:1350px;background:{C['oro']}"></div>
 {acu('verde1',640,-120,520,0,.6)}{acu('arena2',600,920,500,0,.65)}
 <h2 class="abs" style="left:190px;top:290px;width:750px;font-size:64px">No es un camino para hacer en <em>soledad</em></h2>
-<p class="abs lora" style="left:190px;top:510px;width:740px;font-size:36px;line-height:1.38;font-style:italic;color:{C['violeta']}">«Practicar solo, sin el apoyo de hermanos y hermanas, sería demasiado difícil.»</p>
-<p class="abs body" style="left:190px;top:720px;width:740px;font-size:36px">El mismo Thich Nhat Hanh lo dice: hace falta cuidado para que el dolor no abrume.</p>
-<p class="abs body" style="left:190px;top:930px;width:740px;font-size:36px">Lo que se lastimó en un vínculo también se repara en un vínculo. Nadie se regula solo.</p>
+<p class="abs lora" style="left:190px;top:510px;width:740px;font-size:36px;line-height:1.38;font-style:italic;color:{C['violeta']}">«Practicar solo (…) sería demasiado difícil.»</p>
+<p class="abs body" style="left:190px;top:630px;width:740px;font-size:36px">El mismo Thich Nhat Hanh lo dice: hace falta cuidado para que el dolor no abrume.</p>
+<p class="abs body" style="left:190px;top:820px;width:740px;font-size:36px">Lo que se lastimó en un vínculo también se repara en un vínculo. Nadie se regula solo.</p>
 """)
 # 9 cierre
 S[9]=(C['crema'],f'''<div class="num">9/{N}</div>
