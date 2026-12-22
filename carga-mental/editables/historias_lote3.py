@@ -38,7 +38,7 @@ L=[('ventana-de-tolerancia',horizonte(C['menta'],'cortina','50% 40%',K0,'Tu vent
 ('carga-mental',editorial(C['menta'],'post-it','50% 50%','8M · '+K0,'Lo que no se ve','es trabajo','La carga mental, con datos de Uruguay',C['lavanda'])),
 ('violencia-no-es-conflicto',horizonte(C['arena'],'manos-juntas','50% 50%','8M · '+K0,'No es un','conflicto de pareja','Violencia basada en género: cifras y líneas de ayuda',C['menta'])),
 ('interrumpir-el-contacto',circ(C['crema'],'manos-alcanzan','50% 40%',K0,'Interrumpir','el contacto','Cinco formas, desde la Gestalt','lavanda1','menta2')),
-('ruptura-y-reparacion',editorial(C['arena'],'nariz-bebe','50% 40%',K0,'Ruptura y','reparación','Lo que hace seguro a un vínculo no es la perfección',C['verde'])),
+('la-danza-de-la-pareja',editorial(C['arena'],'tazas','50% 55%',K0,'Discutimos','siempre igual','Cuando el problema es la danza, no la pareja',C['verde'])),
 ('estar-a-solas',horizonte(C['crema'],'nina-pasto','60% 50%',K0,'Estar','a solas','Una paradoja de Winnicott',C['arena'])),
 ('limites-con-calidez',circ(C['menta'],'caminar-cerca','40% 50%',K0,'Límites','con calidez','Crianza en la adolescencia','arena1','lavanda0')),
 ('culpa-y-verguenza',editorial(C['crema'],'cara-manos','50% 30%',K0,'Culpa no es','vergüenza','Una mira lo que hice; la otra, lo que soy',C['lavanda']))]
