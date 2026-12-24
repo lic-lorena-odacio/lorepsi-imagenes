@@ -44,8 +44,8 @@ P['09']=(1350,bg('09','#E7DAD1',262,1130)+f'''
 <div class="a q" style="top:712px;transform:rotate(-.6deg)">{st(28)}¿Qué tienes hoy sobre tu mesa?</div>
 <div class="a q" style="top:838px;transform:rotate(.6deg)">{st(28)}¿Qué regalo le llevarías al niño o a la niña que fuiste?</div>
 <p class="a" style="left:96px;top:1040px;width:888px;text-align:center;font-size:33px;color:#46435a">Sin apuro: las preguntas también son parte del viaje.</p>''')
-P['08']=(1350,f'''<img class="a" src="{D}src/08.jpg" style="left:0;top:0;width:1080px"><div class="a" style="left:392px;top:455px;width:680px;height:320px;background:#fff"></div>
-<p class="a" style="left:400px;top:462px;width:590px;font-size:35.5px;line-height:51px">Antes de regresar, los magos fueron advertidos en un sueño. Tanto Freud como Jung les dieron a los sueños un lugar central: los entendían como expresiones del inconsciente.</p>''')
+P['08']=(1350,f'''<img class="a" src="{D}src/08.jpg" style="left:0;top:0;width:1080px"><div class="a" style="left:392px;top:445px;width:680px;height:340px;background:#fff"></div>
+<p class="a" style="left:400px;top:448px;width:584px;font-size:34px;line-height:47px">Antes de regresar, los magos fueron advertidos en un sueño. Freud, Jung y Perls les dieron a los sueños un lugar central: expresiones del inconsciente para Freud y Jung, mensaje existencial para Perls.</p>''')
 P['historia']=(1920,f'''<div class="a" style="left:0;top:0;width:1080px;height:1920px;background:#F2EFED"></div>
 <div class="a" style="left:0;top:0;width:360px;height:1920px;background:#D8EAE3;border-right:4px solid #B8964F"></div>
 <div class="a c" style="left:130px;top:300px;width:470px;transform:rotate(-3deg)"><img src="{M}"></div>
